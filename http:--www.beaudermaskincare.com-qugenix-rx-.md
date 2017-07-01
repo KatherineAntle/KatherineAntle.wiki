@@ -1,0 +1,2 @@
+Now, you will find many creams in the market that list Collagen being an ingredient and claim for effective just because of that reason. Will be - Collagen molecules are extremely big dimensions to be absorbed through the skin care review when applied through a cream. An effective cream will instead enhance the body's skill to produce these proteins in-house.
+http://www.beaudermaskincare.com/qugenix-rx/
